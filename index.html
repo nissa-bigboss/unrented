@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unrented.ai | The CRM You Own — Stop Paying Salesforce Forever</title>
+    <meta name="description" content="Modern CRM you buy once and own forever. Built on open source, configured for your business, no per-seat fees. 5-year savings: $300K-$800K vs Salesforce.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        },
+                        dark: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            400: '#94a3b8',
+                            500: '#64748b',
+                            600: '#475569',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#020617',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero-gradient {
+            background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(34, 197, 94, 0.12), transparent);
+        }
+        .card-hover {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.3);
+        }
+        .glow {
+            box-shadow: 0 0 60px rgba(34, 197, 94, 0.25);
+        }
+        .savings-highlight {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.8; }
+        }
+    </style>
+</head>
+<body class="bg-dark-950 text-dark-100 font-sans antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-dark-950/80 backdrop-blur-lg border-b border-dark-800/50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-gradient-to-br from-brand-400 to-brand-600 rounded-lg flex items-center justify-center">
+                    <span class="text-dark-950 font-bold text-sm">U</span>
+                </div>
+                <span class="text-xl font-bold">Unrented<span class="text-brand-400">.ai</span></span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm">
+                <a href="#how-it-works" class="text-dark-300 hover:text-white transition-colors">How It Works</a>
+                <a href="#pricing" class="text-dark-300 hover:text-white transition-colors">Pricing</a>
+                <a href="#savings" class="text-dark-300 hover:text-white transition-colors">Savings Calculator</a>
+                <a href="#faq" class="text-dark-300 hover:text-white transition-colors">FAQ</a>
+            </div>
+            <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-brand-500 hover:bg-brand-400 text-dark-950 font-semibold px-5 py-2.5 rounded-lg transition-colors">
+                Get Started
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-screen flex items-center pt-20">
+        <div class="max-w-6xl mx-auto px-6 py-20 md:py-32">
+            <div class="max-w-4xl">
+                <div class="inline-flex items-center gap-2 bg-dark-800/50 border border-dark-700/50 rounded-full px-4 py-2 mb-8">
+                    <span class="w-2 h-2 bg-brand-400 rounded-full"></span>
+                    <span class="text-sm text-dark-300">The CRM you own — built on open source</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-[1.1] tracking-tight mb-6">
+                    Stop Renting<br>
+                    <span class="gradient-text">Your CRM</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-dark-300 max-w-2xl mb-6 leading-relaxed">
+                    You're paying Salesforce <strong class="text-white">$100K/year</strong> for software you use 20% of.
+                </p>
+                <p class="text-xl md:text-2xl text-dark-300 max-w-2xl mb-10 leading-relaxed">
+                    What if you bought it once and <strong class="text-brand-400">owned it forever?</strong>
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#how-it-works" class="inline-flex items-center justify-center gap-2 bg-brand-500 hover:bg-brand-400 text-dark-950 font-semibold px-8 py-4 rounded-xl text-lg transition-colors glow">
+                        See How It Works
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                    </a>
+                    <a href="#savings" class="inline-flex items-center justify-center gap-2 bg-dark-800 hover:bg-dark-700 border border-dark-700 text-dark-100 font-semibold px-8 py-4 rounded-xl text-lg transition-colors">
+                        Calculate Your Savings
+                    </a>
+                </div>
+                <!-- Trust badges -->
+                <div class="mt-12 pt-12 border-t border-dark-800/50">
+                    <p class="text-sm text-dark-500 mb-4">Built on proven open-source technology</p>
+                    <div class="flex flex-wrap items-center gap-8">
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl font-bold text-white">Twenty</span>
+                            <span class="text-sm text-dark-400">CRM</span>
+                        </div>
+                        <div class="text-dark-500">•</div>
+                        <div class="flex items-center gap-2 text-dark-400">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                            <span>20k+ stars</span>
+                        </div>
+                        <div class="text-dark-500">•</div>
+                        <div class="text-dark-400 text-sm">Y Combinator-backed</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="py-20 md:py-32 border-t border-dark-800/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="max-w-3xl mb-16">
+                <span class="text-brand-400 font-semibold text-sm uppercase tracking-wider">The Problem</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mt-4 mb-6">
+                    The Salesforce Tax
+                </h2>
+                <p class="text-xl text-dark-400">
+                    Every year, you write a six-figure check to <em>rent</em> software. In return, you get...
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-dark-900/50 border border-dark-800 rounded-2xl p-8 card-hover">
+                    <div class="w-12 h-12 bg-red-500/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Per-Seat Pricing That Punishes Growth</h3>
+                    <p class="text-dark-400">Add 10 salespeople? That's another $20K/year. Growth shouldn't be a penalty.</p>
+                </div>
+                <div class="bg-dark-900/50 border border-dark-800 rounded-2xl p-8 card-hover">
+                    <div class="w-12 h-12 bg-red-500/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">8-15% Annual Price Increases</h3>
+                    <p class="text-dark-400">Because what are you going to do, switch? They know you're locked in.</p>
+                </div>
+                <div class="bg-dark-900/50 border border-dark-800 rounded-2xl p-8 card-hover">
+                    <div class="w-12 h-12 bg-red-500/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Features You'll Never Use</h3>
+                    <p class="text-dark-400">You're subsidizing functionality built for Fortune 500 companies. You use 20% of it.</p>
+                </div>
+                <div class="bg-dark-900/50 border border-dark-800 rounded-2xl p-8 card-hover">
+                    <div class="w-12 h-12 bg-red-500/10 rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Data Held Hostage</h3>
+                    <p class="text-dark-400">Try to leave and watch the export nightmare unfold. They designed it that way.</p>
+                </div>
+            </div>
+            <div class="mt-16 bg-gradient-to-r from-red-900/20 to-dark-900/50 border border-red-900/30 rounded-2xl p-8 md:p-12">
+                <p class="text-xl md:text-2xl font-semibold text-center">
+                    Mid-market companies spend <span class="text-red-400">$500K–$2M</span> on CRM over 5 years.<br>
+                    <span class="text-dark-400 mt-2 block">Most of it is rent.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="py-20 md:py-32 bg-dark-900/30 border-t border-dark-800/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="max-w-3xl mb-16">
+                <span class="text-brand-400 font-semibold text-sm uppercase tracking-wider">The Solution</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mt-4 mb-6">
+                    What If You Just Owned It?
+                </h2>
+                <p class="text-xl text-dark-400">
+                    Unrented delivers a fully-configured CRM that you own completely.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-brand-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Built on Twenty</h3>
+                        <p class="text-dark-400">The #1 open-source CRM. Y Combinator-backed. 20K+ GitHub stars. GPL licensed.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-brand-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Configured for Your Business</h3>
+                        <p class="text-dark-400">Custom objects, fields, workflows tailored to how you actually work.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-brand-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Deployed Your Way</h3>
+                        <p class="text-dark-400">Run it on your infrastructure, or let us host it for you. Your choice.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-brand-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Full Source Code Handover</h3>
+                        <p class="text-dark-400">Your code. Your data. Forever. If we disappear, your CRM keeps running.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gradient-to-r from-brand-900/30 to-dark-900/50 border border-brand-700/30 rounded-2xl p-8 md:p-12">
+                <p class="text-2xl md:text-3xl font-bold text-center">
+                    Buy once. Own forever.<br>
+                    <span class="text-brand-400">No per-seat fees. No lock-in.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-20 md:py-32 border-t border-dark-800/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-400 font-semibold text-sm uppercase tracking-wider">The Process</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mt-4 mb-6">
+                    Salesforce to Freedom in 4 Weeks
+                </h2>
+                <p class="text-xl text-dark-400">
+                    We handle everything. You get a CRM you own.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-dark-900 border border-dark-800 rounded-2xl p-6 relative card-hover">
+                    <div class="absolute -top-3 left-6 bg-brand-500 text-dark-950 font-bold text-xs px-3 py-1 rounded-full">Week 1</div>
+                    <div class="mt-4">
+                        <div class="w-12 h-12 bg-brand-500/10 rounded-xl flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Discovery</h3>
+                        <p class="text-dark-400 text-sm">We learn your business, map your current CRM usage, and design the optimal setup.</p>
+                    </div>
+                </div>
+                <div class="bg-dark-900 border border-dark-800 rounded-2xl p-6 relative card-hover">
+                    <div class="absolute -top-3 left-6 bg-brand-500 text-dark-950 font-bold text-xs px-3 py-1 rounded-full">Weeks 2-3</div>
+                    <div class="mt-4">
+                        <div class="w-12 h-12 bg-brand-500/10 rounded-xl flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Build</h3>
+                        <p class="text-dark-400 text-sm">We configure Twenty with your custom objects, fields, workflows, and integrations.</p>
+                    </div>
+                </div>
+                <div class="bg-dark-900 border border-dark-800 rounded-2xl p-6 relative card-hover">
+                    <div class="absolute -top-3 left-6 bg-brand-500 text-dark-950 font-bold text-xs px-3 py-1 rounded-full">Week 4</div>
+                    <div class="mt-4">
+                        <div class="w-12 h-12 bg-brand-500/10 rounded-xl flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Migrate</h3>
+                        <p class="text-dark-400 text-sm">We move your data from Salesforce/HubSpot and train your team.</p>
+                    </div>
+                </div>
+                <div class="bg-dark-900 border border-brand-600/50 rounded-2xl p-6 relative card-hover">
+                    <div class="absolute -top-3 left-6 bg-brand-400 text-dark-950 font-bold text-xs px-3 py-1 rounded-full">Forever</div>
+                    <div class="mt-4">
+                        <div class="w-12 h-12 bg-brand-500/20 rounded-xl flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Own</h3>
+                        <p class="text-dark-400 text-sm">You get full source code, documentation, and control. It's yours.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 md:py-32 bg-dark-900/30 border-t border-dark-800/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-400 font-semibold text-sm uppercase tracking-wider">Pricing</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mt-4 mb-6">
+                    One-Time Setup + Optional Services
+                </h2>
+                <p class="text-xl text-dark-400">
+                    Pay once to own your CRM. Add services only if you want them.
+                </p>
+            </div>
+            
+            <!-- Setup Pricing -->
+            <div class="mb-16">
+                <h3 class="text-xl font-bold text-center mb-8">Setup <span class="text-dark-400 font-normal">(One-Time)</span></h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-dark-900 border border-dark-800 rounded-2xl p-8 card-hover">
+                        <h4 class="text-lg font-bold mb-2">Standard</h4>
+                        <div class="text-3xl font-bold text-brand-400 mb-4">$15,000</div>
+                        <p class="text-dark-400 text-sm mb-6">Simple CRM needs, under 100 users</p>
+                        <ul class="space-y-3 text-sm text-dark-300">
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Twenty deployment</li>
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Standard customization</li>
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Data migration (CSV)</li>
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Training & documentation</li>
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Full source code</li>
+                        </ul>
+                    </div>
+                    <div class="bg-dark-900 border-2 border-brand-500 rounded-2xl p-8 card-hover relative">
+                        <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-500 text-dark-950 font-bold text-xs px-3 py-1 rounded-full">Most Popular</div>
+                        <h4 class="text-lg font-bold mb-2">Custom</h4>
+                        <div class="text-3xl font-bold text-brand-400 mb-4">$25,000</div>
+                        <p class="text-dark-400 text-sm mb-6">Industry-specific, moderate complexity</p>
+                        <ul class="space-y-3 text-sm text-dark-300">
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Everything in Standard</li>
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Industry-specific objects</li>
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Custom workflows</li>
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>2-3 integrations (Slack, email, etc.)</li>
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Direct Salesforce migration</li>
+                        </ul>
+                    </div>
+                    <div class="bg-dark-900 border border-dark-800 rounded-2xl p-8 card-hover">
+                        <h4 class="text-lg font-bold mb-2">Enterprise</h4>
+                        <div class="text-3xl font-bold text-brand-400 mb-4">$40,000</div>
+                        <p class="text-dark-400 text-sm mb-6">Complex integrations, full migration</p>
+                        <ul class="space-y-3 text-sm text-dark-300">
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Everything in Custom</li>
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Complex integrations</li>
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Full data warehouse sync</li>
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>White-label branding</li>
+                            <li class="flex gap-2"><svg class="w-5 h-5 text-brand-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Extended support (90 days)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Optional Services -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-dark-800/50 border border-dark-700 rounded-2xl p-8">
+                    <h4 class="text-lg font-bold mb-2">Optional: Managed Hosting</h4>
+                    <p class="text-dark-400 text-sm mb-6">Don't want to run your own servers? We'll handle it.</p>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center pb-4 border-b border-dark-700">
+                            <div>
+                                <div class="font-semibold">Basic</div>
+                                <div class="text-sm text-dark-400">Hosting, backups, monitoring</div>
+                            </div>
+                            <div class="text-brand-400 font-bold">$500/mo</div>
+                        </div>
+                        <div class="flex justify-between items-center pb-4 border-b border-dark-700">
+                            <div>
+                                <div class="font-semibold">Standard</div>
+                                <div class="text-sm text-dark-400">+ 99.5% SLA, priority support</div>
+                            </div>
+                            <div class="text-brand-400 font-bold">$1,000/mo</div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <div class="font-semibold">Enterprise</div>
+                                <div class="text-sm text-dark-400">+ 99.9% SLA, dedicated resources</div>
+                            </div>
+                            <div class="text-brand-400 font-bold">$1,500/mo</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-dark-800/50 border border-dark-700 rounded-2xl p-8">
+                    <h4 class="text-lg font-bold mb-2">Optional: AI Support Suite</h4>
+                    <p class="text-dark-400 text-sm mb-6">AI-powered help desk that answers questions and implements changes.</p>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center pb-4 border-b border-dark-700">
+                            <div>
+                                <div class="font-semibold">Basic</div>
+                                <div class="text-sm text-dark-400">AI help desk, simple requests</div>
+                            </div>
+                            <div class="text-brand-400 font-bold">$500/mo</div>
+                        </div>
+                        <div class="flex justify-between items-center pb-4 border-b border-dark-700">
+                            <div>
+                                <div class="font-semibold">Standard</div>
+                                <div class="text-sm text-dark-400">+ auto-implement minor changes</div>
+                            </div>
+                            <div class="text-brand-400 font-bold">$1,000/mo</div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <div class="font-semibold">Enterprise</div>
+                                <div class="text-sm text-dark-400">+ complex change quoting</div>
+                            </div>
+                            <div class="text-brand-400 font-bold">$1,500/mo</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Savings Calculator Section -->
+    <section id="savings" class="py-20 md:py-32 border-t border-dark-800/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-400 font-semibold text-sm uppercase tracking-wider">The Math</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mt-4 mb-6">
+                    What You'll Save
+                </h2>
+                <p class="text-xl text-dark-400">
+                    5-year comparison based on 100 users at Salesforce Enterprise pricing
+                </p>
+            </div>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="border-b border-dark-700">
+                            <th class="py-4 px-4 font-semibold"></th>
+                            <th class="py-4 px-4 font-semibold text-red-400">Salesforce</th>
+                            <th class="py-4 px-4 font-semibold text-brand-400">Unrented (Managed)</th>
+                            <th class="py-4 px-4 font-semibold text-brand-400">Unrented (Self-Hosted)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-dark-800">
+                            <td class="py-4 px-4 text-dark-400">Year 1</td>
+                            <td class="py-4 px-4 text-red-400">$100,000</td>
+                            <td class="py-4 px-4">$49,000</td>
+                            <td class="py-4 px-4">$25,000</td>
+                        </tr>
+                        <tr class="border-b border-dark-800">
+                            <td class="py-4 px-4 text-dark-400">Year 2</td>
+                            <td class="py-4 px-4 text-red-400">$110,000</td>
+                            <td class="py-4 px-4">$24,000</td>
+                            <td class="py-4 px-4 text-brand-400">$0</td>
+                        </tr>
+                        <tr class="border-b border-dark-800">
+                            <td class="py-4 px-4 text-dark-400">Year 3</td>
+                            <td class="py-4 px-4 text-red-400">$121,000</td>
+                            <td class="py-4 px-4">$24,000</td>
+                            <td class="py-4 px-4 text-brand-400">$0</td>
+                        </tr>
+                        <tr class="border-b border-dark-800">
+                            <td class="py-4 px-4 text-dark-400">Year 4</td>
+                            <td class="py-4 px-4 text-red-400">$133,000</td>
+                            <td class="py-4 px-4">$24,000</td>
+                            <td class="py-4 px-4 text-brand-400">$0</td>
+                        </tr>
+                        <tr class="border-b border-dark-800">
+                            <td class="py-4 px-4 text-dark-400">Year 5</td>
+                            <td class="py-4 px-4 text-red-400">$146,000</td>
+                            <td class="py-4 px-4">$24,000</td>
+                            <td class="py-4 px-4 text-brand-400">$0</td>
+                        </tr>
+                        <tr class="border-t-2 border-dark-600">
+                            <td class="py-4 px-4 font-bold">5-Year Total</td>
+                            <td class="py-4 px-4 font-bold text-red-400">$610,000</td>
+                            <td class="py-4 px-4 font-bold">$145,000</td>
+                            <td class="py-4 px-4 font-bold">$25,000</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-4 font-bold text-brand-400">Your Savings</td>
+                            <td class="py-4 px-4">—</td>
+                            <td class="py-4 px-4 font-bold text-brand-400 savings-highlight">$465,000</td>
+                            <td class="py-4 px-4 font-bold text-brand-400 savings-highlight">$585,000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <p class="text-center text-dark-500 text-sm mt-8">
+                *Based on Salesforce Enterprise at $165/user/month with 10% annual price increases. Unrented Managed includes $25K setup + $2K/month hosting & support.
+            </p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 md:py-32 bg-dark-900/30 border-t border-dark-800/50">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-brand-400 font-semibold text-sm uppercase tracking-wider">FAQ</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mt-4">
+                    Common Questions
+                </h2>
+            </div>
+            <div class="space-y-6">
+                <div class="bg-dark-800/50 border border-dark-700 rounded-xl p-6">
+                    <h3 class="text-lg font-bold mb-3">What happens if Unrented goes out of business?</h3>
+                    <p class="text-dark-400">Your CRM keeps running. You own the code, the database, everything. Hire any developer to maintain it. That's the whole point.</p>
+                </div>
+                <div class="bg-dark-800/50 border border-dark-700 rounded-xl p-6">
+                    <h3 class="text-lg font-bold mb-3">Is this really the same as Salesforce?</h3>
+                    <p class="text-dark-400">Twenty has 80% of Salesforce's core features that 80% of companies actually use. Custom objects, workflows, email integration, API access. What it doesn't have: the complexity, the admin overhead, and the six-figure annual bill.</p>
+                </div>
+                <div class="bg-dark-800/50 border border-dark-700 rounded-xl p-6">
+                    <h3 class="text-lg font-bold mb-3">Who maintains this long-term?</h3>
+                    <p class="text-dark-400">Your choice. Self-maintain with your IT team, hire a contractor, or subscribe to our AI Support Suite. The code is standard TypeScript/React — any developer can work on it.</p>
+                </div>
+                <div class="bg-dark-800/50 border border-dark-700 rounded-xl p-6">
+                    <h3 class="text-lg font-bold mb-3">Will my team actually use this?</h3>
+                    <p class="text-dark-400">Twenty has modern UX built like Notion, not like enterprise software from 2005. Users love it. We train your team and provide documentation.</p>
+                </div>
+                <div class="bg-dark-800/50 border border-dark-700 rounded-xl p-6">
+                    <h3 class="text-lg font-bold mb-3">How hard is migration?</h3>
+                    <p class="text-dark-400">We handle it. Export from Salesforce/HubSpot, transform, import. Typical migration: 1 week. We've done it before.</p>
+                </div>
+                <div class="bg-dark-800/50 border border-dark-700 rounded-xl p-6">
+                    <h3 class="text-lg font-bold mb-3">What about integrations?</h3>
+                    <p class="text-dark-400">Twenty has native email and calendar integration. For everything else: webhooks, REST/GraphQL APIs, and Zapier. We'll set up the critical integrations during your build.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who It's For Section -->
+    <section class="py-20 md:py-32 border-t border-dark-800/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-brand-400 font-semibold text-sm uppercase tracking-wider">Who It's For</span>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mt-4 mb-6">
+                        Built for Companies<br>Tired of Renting
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 bg-brand-500/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg">PE-Backed Companies</h4>
+                                <p class="text-dark-400">Where software spend is a board-level concern</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 bg-brand-500/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg">CFOs Tired of Six-Figure Bills</h4>
+                                <p class="text-dark-400">For software that keeps getting more expensive</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 bg-brand-500/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg">Sales Leaders</h4>
+                                <p class="text-dark-400">Who want a CRM their team will actually use</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-10 h-10 bg-brand-500/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg">CTOs</h4>
+                                <p class="text-dark-400">Who want control, not vendor lock-in</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-dark-800 to-dark-900 border border-dark-700 rounded-3xl p-10 md:p-12">
+                    <h3 class="text-lg font-semibold text-dark-400 mb-6">Best fit:</h3>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex gap-3 items-center">
+                            <span class="w-2 h-2 bg-brand-400 rounded-full"></span>
+                            <span>50-500 employees</span>
+                        </li>
+                        <li class="flex gap-3 items-center">
+                            <span class="w-2 h-2 bg-brand-400 rounded-full"></span>
+                            <span>$50K-$300K current CRM spend</span>
+                        </li>
+                        <li class="flex gap-3 items-center">
+                            <span class="w-2 h-2 bg-brand-400 rounded-full"></span>
+                            <span>Salesforce or HubSpot users</span>
+                        </li>
+                        <li class="flex gap-3 items-center">
+                            <span class="w-2 h-2 bg-brand-400 rounded-full"></span>
+                            <span>Contract renewal coming up</span>
+                        </li>
+                    </ul>
+                    <div class="border-t border-dark-700 pt-6">
+                        <h3 class="text-lg font-semibold text-dark-500 mb-4">Not a fit:</h3>
+                        <ul class="space-y-2 text-dark-500 text-sm">
+                            <li>• Companies under 50 employees</li>
+                            <li>• Companies over 1,000 employees</li>
+                            <li>• Heavily regulated industries</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-20 md:py-32 border-t border-dark-800/50">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-6">
+                Ready to Stop Renting?
+            </h2>
+            <p class="text-xl text-dark-400 max-w-2xl mx-auto mb-10">
+                Book a free 30-minute call. We'll review your current CRM spend and show you exactly what Unrented would look like for your business.
+            </p>
+            <a href="mailto:hello@unrented.ai?subject=Interested%20in%20Unrented" class="inline-flex items-center justify-center gap-3 bg-brand-500 hover:bg-brand-400 text-dark-950 font-bold px-10 py-5 rounded-xl text-xl transition-colors glow">
+                Book Your Free Consultation
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <p class="mt-6 text-dark-500 text-sm">Or email us directly: <a href="mailto:hello@unrented.ai" class="text-brand-400 hover:text-brand-300">hello@unrented.ai</a></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-dark-800/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-gradient-to-br from-brand-400 to-brand-600 rounded-lg flex items-center justify-center">
+                        <span class="text-dark-950 font-bold text-sm">U</span>
+                    </div>
+                    <span class="text-lg font-bold">Unrented<span class="text-brand-400">.ai</span></span>
+                </div>
+                <p class="text-dark-500 text-sm">The CRM you own.</p>
+                <div class="flex items-center gap-6 text-sm text-dark-500">
+                    <a href="mailto:hello@unrented.ai" class="hover:text-brand-400 transition-colors">hello@unrented.ai</a>
+                    <span>© 2026 Unrented.ai</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
